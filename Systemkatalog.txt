@@ -1,0 +1,189 @@
+Allgemein|sys-setting-1|Desktophintergrund wechseln|Wähle Bild, Volltonfarbe oder Diashow.|settings|personalization-background
+Allgemein|sys-setting-2|Windows-Design auswählen|Speichere zusammengehörige Farben, Töne, Zeiger und Hintergrund.|settings|themes
+Allgemein|sys-setting-3|Automatischen Hell- oder Dunkelmodus prüfen|Wähle den Windows- und App-Farbmodus sowie die Akzentfarbe.|settings|colors
+Allgemein|sys-setting-4|Sperrbildschirm anpassen|Wähle Hintergrund und verfügbaren Statusinhalt.|settings|lockscreen
+Allgemein|sys-setting-5|Empfehlungen im Startmenü einschränken|Prüfe, welche zuletzt verwendeten Dateien oder hinzugefügten Apps angezeigt werden.|settings|personalization-start
+Allgemein|sys-setting-6|Ordner neben dem Netzschalter auswählen|Blende häufig genutzte Orte wie Downloads im Startmenü ein.|settings|personalization-start-places
+Allgemein|sys-setting-7|Andocklayouts einstellen|Passe Fensterandocken und das Verhalten von Andockgruppen an.|settings|multitasking
+Allgemein|sys-setting-8|Zwischenablageverlauf einstellen|Prüfe, ob Windows mehrere kopierte Inhalte für Windows+V behält.|settings|clipboard
+Allgemein|sys-setting-9|Standardlaufwerk für neue Inhalte wählen|Ändere die Standard-Speicherorte für unterstützte neue Dateien und Apps.|settings|savelocations
+Allgemein|sys-setting-10|Datenträger und Volumes prüfen|Sieh Laufwerke, Volumes und verfügbare Eigenschaften ein.|settings|disksandvolumes
+Allgemein|sys-setting-11|Bereinigungsempfehlungen ansehen|Prüfe große oder selten verwendete Dateien einzeln.|settings|storagerecommendations
+Allgemein|sys-setting-12|Windows-Uhr neu synchronisieren|Prüfe automatische Zeit, Zeitzone und Synchronisationsstatus.|settings|dateandtime
+Allgemein|sys-setting-13|Datums- und Zahlenformate einstellen|Lege fest, wie Windows Datum, Uhrzeit und Zahlen darstellt.|settings|regionformatting
+Allgemein|sys-setting-14|Anzeige- und Eingabesprachen verwalten|Ändere die bevorzugten Sprachen und ihre Reihenfolge.|settings|regionlanguage
+Allgemein|sys-setting-15|Standard-Tastaturlayout wählen|Lege die Standard-Eingabemethode und das Wechselverhalten fest.|settings|keyboard-advanced
+Allgemein|sys-setting-16|Autokorrektur und Textvorschläge prüfen|Passe Schreibunterstützung an deine Eingabemethode an.|settings|typing
+Allgemein|sys-setting-17|Touchpad-Gesten anpassen|Ändere auf unterstützten Geräten Tippen, Scrollen und Mehrfingergesten.|settings|devices-touchpad
+Allgemein|sys-setting-18|Touch-Eingabe prüfen|Verwalte verfügbare Touchoptionen auf Geräten mit Touchscreen.|settings|devices-touch
+Allgemein|sys-setting-19|Stift und Windows Ink einstellen|Passe Zeiger, Handschrift und Stiftverhalten an.|settings|pen
+Allgemein|sys-setting-20|Aktion der Stifttaste festlegen|Wähle auf unterstützten Stiften die Aktionen der Schnellzugrifftaste.|settings|pen-button
+Allgemein|sys-setting-21|Surface-Dial-Menü konfigurieren|Prüfe Bedienelemente für ein kompatibles Rad- oder Dial-Gerät.|settings|wheel
+Allgemein|sys-setting-22|Texteinfügemarke sichtbar machen|Passe Farbe und Größe des Textcursor-Indikators an.|settings|easeofaccess-cursor
+Allgemein|sys-setting-23|Mauszeigergröße und Farbe anpassen|Wähle eine passende Zeigerdarstellung für deinen Bildschirm.|settings|easeofaccess-mousepointer
+Allgemein|sys-setting-24|Windows-Bildschirmlupe einstellen|Wähle Zoomstufe, Ansicht und verfügbare Tastenkürzel.|settings|easeofaccess-magnifier
+Allgemein|sys-setting-25|Tastenkürzel der Einrastfunktion ausschalten|Verhindert, dass fünfmal Umschalt die Einrastfunktion umschaltet. Die Einrastfunktion selbst bleibt wie eingestellt.|sticky-shortcut|sticky-keys
+Allgemein|sys-setting-26|Sprachausgabe konfigurieren|Passe Stimme, Lesegeschwindigkeit und Bedienung der Sprachausgabe an.|settings|easeofaccess-narrator
+Allgemein|sys-setting-27|Farbfilter konfigurieren|Prüfe die Farbfilter für eine besser erkennbare Darstellung.|settings|easeofaccess-colorfilter
+Allgemein|sys-setting-28|Untertitelstil ändern|Passe Textfarbe, Größe und Hintergrund unterstützter Untertitel an.|settings|easeofaccess-closedcaptioning
+Allgemein|sys-setting-29|Mono-Audio prüfen|Leite bei Bedarf beide Audiokanäle gemeinsam aus.|settings|easeofaccess-audio
+Allgemein|sys-setting-30|Unterstützte Hörgeräte koppeln|Öffne unter kompatiblen Windows-11-Versionen die Hörgeräte-Einstellungen.|settings|easeofaccess-hearingaids
+Allgemein|sys-setting-31|Windows-Spracherkennungssprache prüfen|Prüfe die Speech-Sprache und installierte Sprachpakete.|settings|speech
+Allgemein|sys-setting-32|Sprachsteuerung einrichten|Prüfe die auf deiner Windows-Version angebotenen Bedienhilfen für Sprache.|settings|easeofaccess-speechrecognition
+Allgemein|sys-setting-33|Augensteuerung für kompatible Hardware prüfen|Verwalte die Bedienhilfe für ein unterstütztes Blickverfolgungsgerät.|settings|easeofaccess-eyecontrol
+Allgemein|sys-setting-34|Bluetooth-Geräte verwalten|Kopple, entferne oder prüfe angeschlossene Bluetooth-Geräte.|settings|bluetooth
+Allgemein|sys-setting-35|Standarddrucker und Druckerwarteschlange prüfen|Verwalte Drucker und die automatische Wahl des Standarddruckers.|settings|printers
+Allgemein|sys-setting-36|Windows-USB-Benachrichtigungen einstellen|Prüfe Hinweise zu USB-Verbindungsproblemen und verfügbares Ladeverhalten.|settings|usb
+Allgemein|sys-setting-37|Kamera-Geräteeinstellungen öffnen|Wähle eine angeschlossene Kamera und prüfe angebotene Bildoptionen.|settings|camera
+Allgemein|sys-setting-38|Automatische Wiedergabe konfigurieren|Lege die Standardreaktion für Wechseldatenträger und Speicherkarten fest.|settings|autoplay
+Allgemein|sys-setting-39|Auf diesen PC projizieren prüfen|Prüfe verfügbare Optionen für Drahtlosanzeige und Projektion.|settings|project
+Allgemein|sys-setting-40|Dynamische Beleuchtung einstellen|Verwalte bei kompatibler Hardware Helligkeit und Beleuchtungseffekte.|settings|personalization-lighting
+Allgemein|sys-setting-41|Anwesenheitserkennung einstellen|Prüfe auf unterstützten Geräten Optionen für Bildschirm und Annäherung.|settings|presence
+Allgemein|sys-setting-42|Energieempfehlungen durchsehen|Öffne die Windows-Vorschläge für Verbrauch und Anzeige.|settings|energyrecommendations
+Allgemein|sys-setting-43|Energiesparfunktion überblicken|Prüfe auf einem Akkugerät, ob die Sparfunktion aktiv ist.|settings|batterysaver
+Allgemein|sys-setting-44|Energiesparschwelle für Akku wählen|Lege fest, wann Windows automatisch in den Sparmodus wechselt.|settings|batterysaver-settings
+Allgemein|sys-setting-45|Akkuverbrauch nach Apps ansehen|Vergleiche, welche Apps Akkuleistung genutzt haben.|settings|batterysaver-usagedetails
+Allgemein|sys-setting-46|Bildschirm nach 10 Minuten ausschalten|Legt im aktiven Energiesparplan für Netzbetrieb fest, wann Windows den Bildschirm bei Inaktivität ausschalten darf.|power-option|3c0bc021-c8a8-4e07-a973-6b14cbcb2b7e,600,7516b95f-f776-4464-8c53-06167f40cc99||s
+Allgemein|sys-setting-47|Windows-Videowiedergabe optimieren|Prüfe Optionen zu Bildverarbeitung und Akkuverbrauch bei Videos.|settings|videoplayback
+Allgemein|sys-setting-48|App-Lautstärke und Tonausgänge anpassen|Wähle im Lautstärkemixer Pegel und Geräte pro App.|settings|apps-volume
+Allgemein|sys-setting-49|Mikrofonpegel und Eingang testen|Prüfe das Standardmikrofon und seinen Aufnahmepegel.|settings|sound-defaultinputproperties
+Allgemein|sys-setting-50|Eigenschaften des Standardlautsprechers prüfen|Sieh die Einstellungen und unterstützten Formate des Ausgabegeräts an.|settings|sound-defaultoutputproperties
+Allgemein|sys-setting-51|Audiogeräte verwalten|Prüfe verfügbare Ein- und Ausgabegeräte.|settings|sound-devices
+Allgemein|sys-setting-52|Benachrichtigungen beim Spielen begrenzen|Verwalte abhängig von Windows die Fokusregel für Spiele.|settings|quietmomentsgame
+Allgemein|sys-setting-53|Benachrichtigung bei Bildschirmduplizierung begrenzen|Prüfe, welche Hinweise Windows während einer Präsentation anzeigt.|settings|quietmomentspresentation
+Allgemein|sys-setting-54|Benachrichtigungsruhe planen|Prüfe Zeitregeln für Ruhezeiten oder Nicht stören.|settings|quietmomentsscheduled
+Allgemein|sys-setting-55|Nutzungszeit für Windows Update festlegen|Lege fest, in welchem Zeitraum Windows Neustarts normalerweise vermeidet.|settings|windowsupdate-activehours
+Allgemein|sys-setting-56|Neustart für Windows Update planen|Wähle bei einem ausstehenden Update einen passenden Zeitpunkt.|settings|windowsupdate-restartoptions
+Allgemein|sys-setting-57|Update-Neustartbenachrichtigungen einstellen|Prüfe, wie Windows einen geplanten Neustart ankündigen soll.|settings|windowsupdate-options
+Allgemein|sys-setting-58|Windows-Aktivierung prüfen|Sieh Edition und Aktivierungsstatus ein.|settings|activation
+Allgemein|sys-setting-59|Windows-Wiederherstellungsoptionen prüfen|Öffnet Start- und Reparaturoptionen. Wähle eine Aktion erst nach Prüfung ihrer Folgen.|settings|recovery
+Allgemein|sys-setting-60|Anmeldeverfahren verwalten|Prüfe Kennwort, PIN und verfügbare Windows-Hello-Verfahren.|settings|signinoptions
+Allgemein|sys-setting-61|Dynamische Sperre einstellen|Prüfe die automatische Sperre bei Entfernung eines gekoppelten Geräts.|settings|signinoptions-dynamiclock
+Allgemein|sys-setting-62|Fingerabdruck für Windows Hello einrichten|Öffnet die Einrichtung auf einem Gerät mit Fingerabdrucksensor.|settings|signinoptions-launchfingerprintenrollment
+Allgemein|sys-setting-63|Gesichtserkennung für Windows Hello einrichten|Öffnet die Einrichtung für kompatible Kameras.|settings|signinoptions-launchfaceenrollment
+Allgemein|sys-setting-64|Anmeldesicherheitsschlüssel verwalten|Öffne den Windows-Dialog für unterstützte Sicherheitsschlüssel.|settings|signinoptions-launchsecuritykeyenrollment
+Allgemein|sys-setting-65|Lokale Benutzerkonten verwalten|Prüfe zusätzliche Konten und ihre Rolle auf diesem PC.|settings|otherusers
+Allgemein|sys-setting-66|Geräteverschlüsselung prüfen|Sieh auf unterstützten Geräten den Verschlüsselungsstatus ein.|settings|deviceencryption
+Allgemein|sys-setting-67|Installierte Schriftarten verwalten|Prüfe und organisiere Schriftfamilien für Windows-Apps.|settings|fonts
+Allgemein|sys-setting-68|Bildschirmtastatur gestalten|Passe auf kompatiblen Windows-Versionen Größe und Design an.|settings|personalization-touchkeyboard
+Allgemein|sys-setting-69|Darstellung der Texteingabe anpassen|Verwalte Designs für unterstützte Eingabeoberflächen.|settings|personalization-textinput
+Allgemein|sys-setting-70|Automatische Bildschirmdrehung prüfen|Verwalte die Rotationssperre auf einem Gerät mit Lagesensor.|settings|screenrotation
+Allgemein|sys-setting-71|Schnelleinstellungen prüfen|Öffne verfügbare Windows-Einstellungen für Schnellaktionen.|settings|controlcenter
+Allgemein|sys-setting-72|SIM-Verbindung und mobile Daten prüfen|Verwalte Mobilfunkoptionen auf Geräten mit integriertem Mobilfunk.|settings|network-cellular
+Privatsphäre|sys-setting-73|Allgemeine Datenschutzeinstellungen prüfen|Prüfe die angebotenen Windows-Schalter zu Personalisierung und Empfehlungen.|settings|privacy-general
+Privatsphäre|sys-setting-74|Werbe-ID für Apps verwalten|Steuere, ob unterstützte Apps die Windows-Werbe-ID verwenden dürfen.|settings|privacy-advertisingid
+Privatsphäre|sys-setting-75|Aktivitätsverlauf prüfen|Sieh nach, welche lokalen Aktivitätsoptionen Windows auf dieser Version anbietet.|settings|privacy-activityhistory
+Privatsphäre|sys-setting-76|Zugriff auf App-Diagnose einschränken|Prüfe, welche Apps Diagnoseinformationen anderer Apps lesen dürfen.|settings|privacy-appdiagnostics
+Privatsphäre|sys-setting-77|Zugriff auf Kontoinformationen einstellen|Verwalte den Zugriff unterstützter Apps auf Kontodetails.|settings|privacy-accountinfo
+Privatsphäre|sys-setting-78|Kalenderberechtigungen pro App einstellen|Wähle, welche Apps auf Termine zugreifen dürfen.|settings|privacy-calendar
+Privatsphäre|sys-setting-79|Kontaktberechtigungen kontrollieren|Prüfe den Zugriff von Apps auf deine Windows-Kontakte.|settings|privacy-contacts
+Privatsphäre|sys-setting-80|E-Mail-Zugriff pro App prüfen|Verwalte die angebotenen Berechtigungen für E-Mail-Daten.|settings|privacy-email
+Privatsphäre|sys-setting-81|Nachrichtenberechtigungen prüfen|Steuere den Zugriff unterstützter Apps auf Nachrichtenfunktionen.|settings|privacy-messaging
+Privatsphäre|sys-setting-82|Zugriff auf Anruffunktionen steuern|Prüfe, welche Apps Anruffunktionen nutzen dürfen.|settings|privacy-phonecalls
+Privatsphäre|sys-setting-83|Berechtigung für Anrufverlauf prüfen|Lege den Zugriff unterstützter Apps auf deinen Anrufverlauf fest.|settings|privacy-callhistory
+Privatsphäre|sys-setting-84|Zugriff auf Aufgaben verwalten|Prüfe, welche Apps die Windows-Aufgabenberechtigung erhalten.|settings|privacy-tasks
+Privatsphäre|sys-setting-85|Bildbibliothek pro App freigeben|Verwalte App-Zugriffe auf deine Bildbibliothek.|settings|privacy-pictures
+Privatsphäre|sys-setting-86|Videobibliothek pro App freigeben|Verwalte App-Zugriffe auf deine Videobibliothek.|settings|privacy-videos
+Privatsphäre|sys-setting-87|Zugriff auf die Musikbibliothek prüfen|Lege fest, welche unterstützten Apps auf die Musikbibliothek zugreifen dürfen.|settings|privacy-musiclibrary
+Privatsphäre|sys-setting-88|Dokumentenzugriff von Apps prüfen|Verwalte App-Berechtigungen für den Dokumentenordner.|settings|privacy-documents
+Privatsphäre|sys-setting-89|Zugriff auf Downloads verwalten|Prüfe die auf deinem Windows verfügbaren App-Freigaben für Downloads.|settings|privacy-downloadsfolder
+Privatsphäre|sys-setting-90|Erweiterten Dateisystemzugriff prüfen|Vergleiche die Zugriffsrechte unterstützter Apps auf deine Dateien.|settings|privacy-broadfilesystemaccess
+Privatsphäre|sys-setting-91|Automatische Cloud-Dateidownloads verwalten|Prüfe Berechtigungen für Apps, die Onlinedateien automatisch herunter- oder nachladen.|settings|privacy-automaticfiledownloads
+Privatsphäre|sys-setting-92|App-Zugriff auf Benachrichtigungsdaten prüfen|Prüfe, welche Apps Benachrichtigungsinformationen lesen dürfen.|settings|privacy-notifications
+Privatsphäre|sys-setting-93|App-Steuerung für Funkgeräte prüfen|Lege fest, welche unterstützten Apps Funkverbindungen steuern dürfen.|settings|privacy-radios
+Privatsphäre|sys-setting-94|Kommunikation mit weiteren Geräten prüfen|Kontrolliere die Windows-Freigabe für unterstützte Geräte.|settings|privacy-customdevices
+Privatsphäre|sys-setting-95|Zubehör-App-Berechtigungen verwalten|Prüfe die Berechtigungen für Apps mit unterstütztem Zubehör.|settings|privacy-accessoryapps
+Privatsphäre|sys-setting-96|Bewegungsdaten für Apps verwalten|Prüfe den Zugriff auf Sensordaten auf Geräten mit Bewegungserkennung.|settings|privacy-motion
+Privatsphäre|sys-setting-97|Zugriff auf Blickverfolgungsdaten verwalten|Prüfe die App-Freigaben bei kompatiblen Blickverfolgungsgeräten.|settings|privacy-eyetracker
+Privatsphäre|sys-setting-98|Onlinespracherkennung steuern|Prüfe, ob Windows die Online-Sprachfunktion für unterstützte Apps verwenden darf.|settings|privacy-speech
+Privatsphäre|sys-setting-99|Personalisierung von Handschrift und Eingabe prüfen|Prüfe das persönliche Wörterbuch und die verfügbaren Lernoptionen.|settings|privacy-speechtyping
+Privatsphäre|sys-setting-100|Sprachaktivierung pro App prüfen|Verwalte die erlaubten Aktivierungspläne für Sprachfunktionen.|settings|privacy-voiceactivation
+Privatsphäre|sys-setting-101|Hintergrundaktivität von Apps prüfen|Unter Windows 10 gibt es eine zentrale Liste. Unter Windows 11 findest du verfügbare Optionen je App.|settings|privacy-backgroundapps
+Privatsphäre|sys-setting-102|App-Berechtigung für Bildschirmaufnahmen prüfen|Prüfe, welche unterstützten Apps programmatisch Fenster oder Bildschirme erfassen dürfen.|settings|privacy-graphicscaptureprogrammatic
+Privatsphäre|sys-setting-103|Rahmenlose Bildschirmaufnahme prüfen|Verwalte auf unterstützten Windows-Versionen die entsprechende Aufnahmeberechtigung.|settings|privacy-graphicscapturewithoutborder
+Privatsphäre|sys-setting-104|Räumliche Wahrnehmung im Hintergrund prüfen|Verwalte App-Rechte für unterstützte Mixed-Reality-Hardware.|settings|privacy-backgroundspatialperception
+Privatsphäre|sys-setting-105|Mixed-Reality-Umgebungsdaten verwalten|Prüfe bei einer kompatiblen Windows-Installation die Freigabe erfasster Umgebungsdaten.|settings|privacy-holographic-environment
+Privatsphäre|sys-setting-106|Geräteortung prüfen|Sieh nach, ob Windows die Ortungsfunktion für dieses Gerät anbietet und ob sie aktiv ist.|settings|findmydevice
+Privatsphäre|sys-setting-107|Windows-Suchberechtigungen konfigurieren|Prüfe Suchverlauf, SafeSearch und Cloud-Inhalte in der Windows-Suche.|settings|search-permissions
+Privatsphäre|sys-setting-108|Windows-Synchronisierung prüfen|Prüfe, welche Windows-Einstellungen über dein Konto übernommen werden.|settings|sync
+Privatsphäre|sys-setting-109|Geräteübergreifende App-Nutzung prüfen|Verwalte das Teilen von App-Erlebnissen mit weiteren Geräten.|settings|crossdevice
+Privatsphäre|sys-setting-110|Zugriff von Telefonen auf den PC prüfen|Verwalte verknüpfte Mobilgeräte und angebotene geräteübergreifende Funktionen.|settings|mobile-devices
+Apps|sys-setting-111|Zuordnung für Webseiten-Apps aufräumen|Entferne bei Bedarf die automatische Weiterleitung unterstützter URLs in installierte Apps.|settings|appsforwebsites
+Apps|sys-setting-112|Offlinekarten und Speicherbelegung prüfen|Prüfe, welche Karten Windows auf dieser Version offline verwaltet.|settings|maps
+Apps|sys-setting-113|Gespeicherte Kartenregionen einzeln prüfen|Bearbeite die angebotene Auswahl gespeicherter Regionen, wenn du Offlinekarten nicht mehr brauchst.|settings|maps-downloadmaps
+Apps|sys-setting-114|Automatische Speicherbereinigung einstellen|Wähle, wann Storage Sense temporäre Inhalte bereinigen darf.|settings|storagepolicies
+Apps|sys-setting-115|Bereinigung großer und ungenutzter Dateien prüfen|Sichte die Windows-Empfehlungen und wähle Dateien einzeln aus.|settings|storagerecommendations
+Apps|sys-setting-116|Nicht mehr verwendete Telefonverknüpfungen entfernen|Öffne die Liste verbundener Mobilgeräte und entferne nur nicht mehr genutzte Verknüpfungen.|settings|mobile-devices
+Apps|sys-setting-117|Empfehlungen zu neuen Apps im Startmenü prüfen|Verwalte Hinweise auf neu hinzugefügte Apps und angezeigte Empfehlungen.|settings|personalization-start
+Apps|sys-setting-118|Personalisierte Tipps nach Gerätenutzung prüfen|Prüfe, wofür Windows das Gerät einordnet und welche Vorschläge daraus entstehen.|settings|deviceusage
+Apps|sys-setting-119|Vorinstallierte Nachrichten-Apps prüfen|Prüfe in der App-Liste, ob du eine vorhandene Nachrichten-App entfernen möchtest.|settings|appsfeatures
+Apps|sys-setting-120|Widgets oder News aus der Taskleiste ausblenden|Unter Windows 11 nutze den Widgets-Schalter. In Windows 10 findest du Neuigkeiten und interessante Themen im Kontextmenü der Taskleiste.|settings|taskbar
+Apps|sys-setting-121|Ordner und Windows-Sicherung prüfen|Verwalte die Windows-Sicherung für unterstützte Ordner, wenn sie in deinem System angeboten wird.|settings|backup
+Autostart|sys-setting-122|Wiederstart von Apps nach der Anmeldung prüfen|Prüfe in Anmeldeoptionen, ob neu startbare Apps nach der Anmeldung erneut geöffnet werden.|settings|signinoptions
+Autostart|sys-setting-123|Startauswirkung von Autostart-Apps prüfen|Vergleiche den von Windows gemeldeten Einfluss, bevor du entbehrliche Launcher ausschaltest.|settings|startupapps
+Dienste|sys-service-spooler|Druckwarteschlange prüfen|Druckaufträge werden an diesen Dienst übergeben. Zeigt den aktuellen Dienststatus.|service-report|Spooler
+Dienste|sys-service-audiosrv|Windows Audio prüfen|Verwaltet die Audioausgabe und -aufnahme für Windows-Apps. Zeigt den aktuellen Dienststatus.|service-report|Audiosrv
+Dienste|sys-service-audioendpointbuilder|Audio-Endpunkterstellung prüfen|Ermittelt die für Windows Audio bereitstehenden Geräte. Zeigt den aktuellen Dienststatus.|service-report|AudioEndpointBuilder
+Dienste|sys-service-wlansvc|WLAN-Autokonfiguration prüfen|Verwaltet WLAN-Suche und Verbindungen. Zeigt den aktuellen Dienststatus.|service-report|WlanSvc
+Dienste|sys-service-wcmsvc|Windows-Verbindungsverwaltung prüfen|Wirkt am Herstellen und Halten von Netzwerkverbindungen mit. Zeigt den aktuellen Dienststatus.|service-report|Wcmsvc
+Dienste|sys-service-dhcp|DHCP-Client prüfen|Bezieht Netzwerkkonfiguration bei automatischer IP-Zuweisung. Zeigt den aktuellen Dienststatus.|service-report|Dhcp
+Dienste|sys-service-dnscache|DNS-Client prüfen|Speichert aufgelöste Namen zwischen. Zeigt den aktuellen Dienststatus.|service-report|Dnscache
+Dienste|sys-service-bthserv|Bluetooth-Unterstützung prüfen|Unterstützt Erkennung und Zuordnung von Bluetooth-Geräten. Zeigt den aktuellen Dienststatus.|service-report|bthserv
+Dienste|sys-service-deviceassociationservice|Gerätezuordnung prüfen|Unterstützt die Kopplung neuer Geräte. Zeigt den aktuellen Dienststatus.|service-report|DeviceAssociationService
+Dienste|sys-service-stisvc|Windows-Bilderfassung prüfen|Wirkt bei der Verbindung unterstützter Scanner mit. Zeigt den aktuellen Dienststatus.|service-report|stisvc
+Dienste|sys-service-wsearch|Windows-Suche prüfen|Verwaltet die lokale Suchindizierung. Zeigt den aktuellen Dienststatus.|service-report|WSearch
+Dienste|sys-service-sysmain|SysMain prüfen|Windows nutzt diesen Dienst für Vorlade- und Optimierungsfunktionen. Zeigt den aktuellen Dienststatus.|service-report|SysMain
+Dienste|sys-service-installservice|Microsoft Store-Installationsdienst prüfen|Wirkt bei der Installation von Store-Apps mit. Zeigt den aktuellen Dienststatus.|service-report|InstallService
+Dienste|sys-service-appxsvc|AppX-Bereitstellung prüfen|Wirkt bei der Bereitstellung paketierter Windows-Apps mit. Zeigt den aktuellen Dienststatus.|service-report|AppXSvc
+Dienste|sys-service-clipsvc|Clientlizenzdienst prüfen|Unterstützt Store-App-Lizenzierung. Zeigt den aktuellen Dienststatus.|service-report|ClipSVC
+Dienste|sys-service-dosvc|Übermittlungsoptimierung prüfen|Koordiniert die dafür vorgesehenen Windows- und App-Downloads. Zeigt den aktuellen Dienststatus.|service-report|DoSvc
+Dienste|sys-service-bits|Intelligenter Hintergrundübertragungsdienst prüfen|Unterstützt Hintergrundübertragungen für Windows und Apps. Zeigt den aktuellen Dienststatus.|service-report|BITS
+Dienste|sys-service-wuauserv|Windows Update prüfen|Wirkt beim Erkennen und Installieren von Windows-Updates mit. Zeigt den aktuellen Dienststatus.|service-report|wuauserv
+Dienste|sys-service-schedule|Aufgabenplanung prüfen|Startet von Windows und Programmen registrierte Aufgaben. Zeigt den aktuellen Dienststatus.|service-report|Schedule
+Dienste|sys-service-eventlog|Windows-Ereignisprotokoll prüfen|Verwaltet lokale Ereignisprotokolle. Zeigt den aktuellen Dienststatus.|service-report|EventLog
+Dienste|sys-service-winmgmt|Windows-Verwaltungsinstrumentation prüfen|Stellt Systeminformationen für Diagnosen bereit. Zeigt den aktuellen Dienststatus.|service-report|Winmgmt
+Dienste|sys-service-vss|Volumeschattenkopie prüfen|Unterstützt Volume-Snapshots für Sicherung und Wiederherstellung. Zeigt den aktuellen Dienststatus.|service-report|VSS
+Dienste|sys-service-swprv|Microsoft-Softwareschattenkopie-Anbieter prüfen|Verwaltet softwarebasierte Schattenkopien. Zeigt den aktuellen Dienststatus.|service-report|swprv
+Dienste|sys-service-w32time|Windows-Zeitgeber prüfen|Synchronisiert die Windows-Uhr, wenn dafür konfiguriert. Zeigt den aktuellen Dienststatus.|service-report|W32Time
+Dienste|sys-service-plugplay|Plug & Play prüfen|Verwaltet das Erkennen neu angeschlossener Geräte. Zeigt den aktuellen Dienststatus.|service-report|PlugPlay
+Autostart|sys-tool-user-startup|Eigenen Autostart-Ordner öffnen|Verwalte Verknüpfungen, die bei deiner Anmeldung gestartet werden.|tool|startup-user
+Autostart|sys-tool-common-startup|Gemeinsamen Autostart-Ordner öffnen|Prüfe Verknüpfungen, die für alle Benutzer zur Anmeldung vorgesehen sind.|tool|startup-common
+Autostart|sys-tool-registry-report|Autostart-Quellen auflisten|Liest Namen und Speicherorte registrierter Windows-Autostarteinträge aus.|system-report|startup-inventory
+Autostart|sys-tool-task-manager|Autostart im Task-Manager untersuchen|Vergleiche, welche Einträge aktiviert sind und welchen Startaufwand Windows meldet.|tool|taskmanager
+Autostart|sys-tool-task-scheduler|Aufgaben mit Anmeldetrigger prüfen|Öffne die Aufgabenplanung und prüfe in der Bibliothek die Trigger der ausgewählten Aufgabe.|tool|scheduler
+Autostart|sys-tool-boot-events|Startprobleme im Ereignisprotokoll untersuchen|Unter Microsoft → Windows → Diagnostics-Performance findest du auf unterstützten Systemen Angaben zum Systemstart.|tool|event-viewer
+Autostart|sys-tool-boot-config|Startkonfiguration ansehen|Öffnet die Windows-Systemkonfiguration mit Angaben zum Start und Diagnoseoptionen.|tool|msconfig
+Autostart|sys-tool-startup-guide|Verknüpfung zum Autostart hinzufügen|Microsoft erklärt den benutzerspezifischen Startordner und das Anlegen einer eigenen App-Verknüpfung.|guide|https://support.microsoft.com/en-us/windows/experience/startup-boot/configure-startup-applications-in-windows
+Autostart|sys-tool-startup-publisher|Herausgeber einer Autostart-App überprüfen|Prüfe im Task-Manager Herausgeber und Dateispeicherort eines Eintrags, wenn du ihn nicht zuordnen kannst.|tool|taskmanager
+Autostart|sys-tool-discord|Discord-Start bei der Anmeldung umschalten|Prüfe in Discord unter Benutzereinstellungen → Windows-Einstellungen den automatischen Start.|guide|https://support.discord.com/hc/en-us/articles/211339918-How-do-I-disable-auto-start-on-launch
+Autostart|sys-tool-edge|Automatischen Hintergrundstart von Microsoft Edge prüfen|Microsoft beschreibt die Startoptionen von Edge und wie du automatisches Öffnen nach der Anmeldung anpasst.|guide|https://support.microsoft.com/en-us/edge/stop-microsoft-edge-from-starting-automatically
+Autostart|sys-tool-startup-toast|Benachrichtigung für neue Autostart-Apps prüfen|Suche in den Benachrichtigungseinstellungen nach Hinweisen für neu registrierte Autostart-Apps, falls Windows sie anbietet.|settings|notifications
+Apps|sys-tool-xps-viewer|XPS-Viewer prüfen|Prüfe in den optionalen Features, ob der Viewer für XPS-Dateien installiert ist und ob du ihn noch brauchst.|settings|optionalfeatures
+Apps|sys-tool-wireless-display|Optionale Drahtlosanzeige prüfen|Verwalte die Komponente, die für das Empfangen drahtloser Projektion benötigt wird.|settings|optionalfeatures
+Apps|sys-tool-media-player|Windows Media Player Legacy prüfen|Schau nach, ob der klassische Player als optionale Komponente installiert ist.|settings|optionalfeatures
+Apps|sys-tool-openssh-client|OpenSSH-Client prüfen|Verwalte die optionale Windows-Komponente zum Herstellen von SSH-Verbindungen.|settings|optionalfeatures
+Apps|sys-tool-openssh-server|OpenSSH-Server prüfen|Schau nach, ob die Komponente zum Annehmen von SSH-Verbindungen auf diesem PC benötigt wird.|settings|optionalfeatures
+Apps|sys-tool-rsats|RSAT-Verwaltungswerkzeuge prüfen|Prüfe einzelne optionale RSAT-Komponenten, falls du den PC zur Netzwerkverwaltung verwendest.|settings|optionalfeatures
+Apps|sys-tool-powershell-ise|Windows PowerShell ISE prüfen|Prüfe, ob die klassische Windows-PowerShell-Oberfläche als optionale Komponente angezeigt wird.|settings|optionalfeatures
+Apps|sys-tool-tftp|TFTP-Client prüfen|Prüfe in Windows-Features, ob das ältere Dateiübertragungswerkzeug benötigt wird.|tool|windows-features
+Apps|sys-tool-telnet|Telnet-Client prüfen|Prüfe das optionale ältere Terminalwerkzeug. Normale moderne Windows-Verbindungen brauchen es nicht.|tool|windows-features
+Apps|sys-tool-iis|IIS-Webserver-Komponenten prüfen|Prüfe bei einer Entwicklerinstallation, ob die lokalen Webserver-Komponenten genutzt werden.|tool|windows-features
+Apps|sys-tool-hyperv|Hyper-V-Komponenten prüfen|Sichte die Virtualisierungsfunktion. Behalte sie bei, wenn du damit virtuelle Maschinen betreibst.|tool|windows-features
+Apps|sys-tool-wsl|Subsystem für Linux prüfen|Prüfe vorhandene WSL-Funktionen. Sichte zuvor verwendete Linux-Distributionen und Daten.|tool|windows-features
+Apps|sys-tool-sandbox|Windows-Sandbox prüfen|Prüfe, ob die temporäre Windows-Testumgebung in deiner Edition installiert ist.|tool|windows-features
+Apps|sys-tool-work-folders|Arbeitsordner-Client prüfen|Sichte, ob ein Arbeitsordner-Client für deine Organisation benötigt wird.|tool|windows-features
+Apps|sys-tool-fax|Windows-Faxkomponenten prüfen|Öffne die optionale Funktionsliste und prüfe, ob der PC Faxfunktionen verwendet.|tool|windows-features
+Apps|sys-tool-temp|Temporäre Dateien einzeln bereinigen|Öffne unter Speicher die temporären Dateien und prüfe die Auswahl vor dem Löschen.|settings|storagesense
+Apps|sys-tool-desktop-apps|Klassische Desktopprogramme aufräumen|Öffnet Windows-Programme und Features. Prüfe Veröffentlichungsdatum und Herausgeber der Anwendungen.|tool|installed-programs
+Apps|sys-tool-old-windows|Dateien einer früheren Windows-Installation prüfen|Sichte die Speicherkategorien. Entfernen der alten Installation kann die Rückkehr zur vorherigen Version unmöglich machen.|settings|storagesense
+Apps|sys-tool-recycle|Zeit für automatische Papierkorbbereinigung prüfen|Wähle in Storage Sense das gewünschte Aufbewahrungsverhalten.|settings|storagepolicies
+Apps|sys-tool-disk-cleanup|Datenträgerbereinigung öffnen|Die klassische Bereinigung zeigt Dateiarten vor dem Auswählen und Löschen an.|tool|disk-cleanup
+Allgemein|sys-tool-file-ext|Dateiendungen im Explorer anzeigen|Zeigt Endungen wie .exe und .pdf auch für bekannte Dateitypen an. Die Einstellung lässt sich über den Verlauf zurücknehmen.|explorer|extensions
+Allgemein|sys-tool-hidden-files|Versteckte Dateien im Explorer sichtbar machen|Zeigt normale versteckte Dateien und Ordner an. Geschützte Systemdateien behalten ihre eigene Einstellung.|explorer|hidden
+Allgemein|sys-tool-explorer-home|Explorer-Startansicht auswählen|Öffne Explorer-Optionen → Allgemein. Wähle eine Startansicht wie Dieser PC, wenn sie verfügbar ist.|tool|folder-options
+Allgemein|sys-tool-system-events|Lokale Systemereignisse prüfen|Öffne Windows-Protokolle → System und prüfe Ereignisse um den Zeitpunkt eines Fehlers.|tool|event-viewer
+Allgemein|sys-tool-disk-opt|Windows-Laufwerksoptimierung prüfen|Öffnet den Laufwerksplan für Datenträgeroptimierung und zeigt deren letzten Status.|tool|optimize-drives
+Allgemein|sys-tool-reliability|Zuverlässigkeitsverlauf öffnen|Zeigt Abstürze, Windows-Fehler und Installationen auf einer Zeitleiste an.|tool|reliability
+Allgemein|sys-tool-monitor|Ressourcenauslastung im Detail prüfen|Öffnet den Ressourcenmonitor für CPU, Speicher, Datenträger und Netzwerk.|tool|resource-monitor
+Allgemein|sys-tool-power-model|Vorhandene Windows-Energiesparpläne prüfen|Öffnet die klassischen Energieoptionen, damit du verfügbare Pläne und deren Einstellungen vergleichen kannst.|tool|power-options
+

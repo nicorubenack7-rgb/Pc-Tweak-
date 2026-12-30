@@ -1,0 +1,12 @@
+*.exe
+*.dll
+*.pdb
+*.pem
+*.key
+*.sqlite*
+*.db*
+.env*
+server-data/
+node_modules/
+Lizenzserver.txt
+*Lizenzschluessel*
